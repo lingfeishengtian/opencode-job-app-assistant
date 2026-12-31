@@ -1,0 +1,10 @@
+{
+  "extends": "../../node_modules/@opencode/plugin/gui-experimental/tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "outDir": "../../tmp-gui-build",
+    "types": []
+  },
+  "files": ["../../node_modules/@opencode/plugin/gui-experimental/opencode.d.ts"],
+  "include": ["../../plugins/autjob/gui/**/*.ts"]
+}

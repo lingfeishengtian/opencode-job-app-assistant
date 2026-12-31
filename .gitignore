@@ -1,0 +1,61 @@
+# ===== AutoJobApper .gitignore — "never publish personal data" =====
+# Standing directive (2026-12-31): run `sh scripts/pii-scan.sh` before any push.
+
+# --- Dependencies ---
+node_modules/
+
+# --- Local state & personal data stores ---
+data/
+documents/
+resume-src/*
+!resume-src/README.md
+
+# --- LaTeX sources & build artifacts (resume sources live in resume-src/) ---
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.idx
+*.ilg
+*.ind
+*.lof
+*.lot
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+*.tex.bak
+
+# --- Rendered binaries (a compiled resume carries contact info on page 1) ---
+*.pdf
+
+# --- Logs ---
+*.log
+
+# --- Secrets / credentials / keys ---
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.netrc
+.npmrc
+id_rsa*
+id_ed25519*
+credentials*
+secrets*
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# --- Generated test artifacts ---
+tmp-gui-build/
+test/gui/harness.html
+
+# --- OS / editor noise ---
+.DS_Store
+Thumbs.db

@@ -1,0 +1,221 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+% ATS unicode mapping: pdfTeX-only primitives; guard so the file also compiles under XeTeX (Tectonic)
+\ifdefined\pdfglyphtounicode
+  \input{glyphtounicode}
+\fi
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.35in}
+\addtolength{\textheight}{0.85in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable (pdfTeX-only; no-op under XeTeX)
+\ifdefined\pdfgentounicode
+  \pdfgentounicode=1
+\fi
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-3pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \multicolumn{2}{l}{\textit{\small #3\if\relax\detokenize{#4}\relax\else{} \textbar{} #4\fi}} \\
+    \end{tabular*}\vspace{-8pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-8pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-8pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, itemsep=8pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Jane Q Sample} \\ \vspace{0pt}
+    \small Springfield, TX $|$ 555-010-4321 $|$ \href{mailto:jane.sample@example.com}{\underline{jane.sample@example.com}} $|$ 
+    \href{https://github.com/janesample}{\underline{Github}} $|$
+    \href{https://www.linkedin.com/in/janesample/}{\underline{LinkedIn}}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Professional Summary}
+  {\small Software engineer building web applications and cloud services, with professional experience in adtech and payments and independent projects spanning mobile apps and Rust SDKs. Created a client-facing payment portal processing over \$30K daily and accelerated software delivery through reusable components and deployment automation. Combines a cybersecurity background with experience in systems programming to address application security, performance, and reliability.\par}
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Developer (focus on Frontend)}{Jun 2025 -- Present}
+      {SampleCo}{Springfield, TX}
+      \resumeItemListStart
+        \resumeItem{Created a client-facing payment portal processing over \$30k daily and saving $\sim$\$3 million in commissions per year}
+        \resumeItem{Built and maintained 3 adtech applications and 3 internal packages supporting campaign management, advertiser onboarding, performance reporting, and bidding}
+        \resumeItem{Accelerated the UX-to-production process by $\sim$25\% through the creation of a company-specific component library}
+        \resumeItem{Developed over 1,000 unit and end-to-end tests using Playwright and automated testing pipelines}
+        \resumeItem{Identified and remediated $\sim$450 frontend security gaps and managed security audits on repositories}
+        % \resumeItem{Engineered full-stack TypeScript services on Cloudflare Workers using D1, R2, Tunnels, and VPC connectivity}
+        \resumeItem{Automated 80\% of routine daily Linear tickets with an AI-orchestrated workflow harnessing specialized custom agents using Cloudflare \& Claude Managed Agents}
+        \resumeItem{Reduced deployment time from 20 minutes to 3 minutes by rewriting CI/CD pipelines to automate deployments}
+  % \resumeItem{Designed and Deployed architecture for permissioning microservice using Kubernetes, Helm Charts, and AWS EKS}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Security Analyst}{Sep 2022 -- May 2025}
+      {State University Security Apprenticeship Program}{Springfield, TX}
+      \resumeItemListStart
+        \resumeItem{Utilized Splunk and Elastic SIEMs to aggregate data using SQL, ESQL, Splunk Query, Kibana, and GraphQL}
+        \resumeItem{Analyzed network packets from ExtraHop and device endpoints’ logging data sourced through CrowdStrike Falcon}
+        \resumeItem{Bolstered campus network security by automating workflows with Python \& Postman to retrieve data from REST APIs}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+    \resumeProjectHeading
+          {\textbf{Stockalationships} $|$ \emph{Rust, Axum, PostgreSQL, React, TypeScript, Docker}}{Jul 2026 -- Present}
+          \resumeItemListStart
+            \resumeItem{Built a full-stack multiplayer LMSR prediction market with market management and trading APIs}
+            \resumeItem{Engineered an asynchronous Rust LMSR market engine with company-routed workers preventing race conditions}
+\resumeItem{Implemented atomic PostgreSQL settlement for trades, positions, balances, fees, and pricing}          \resumeItemListEnd
+    \resumeProjectHeading
+          {\textbf{Fovus Challenge} $|$ \emph{AWS, CDK, DynamoDB, S3, AWS Amplify, Amazon VPC, EC2, Bash}}{May 2024}
+          \resumeItemListStart
+            \resumeItem{Built a scalable, serverless, self-deployable web application using AWS CDK, DynamoDB, S3, and AWS Amplify that
+            can automatically start/stop EC2 instances while ensuring network security through pre-signed URLs}
+          \resumeItemListEnd  
+    \resumeProjectHeading
+          {\textbf{TAMUHack Hackathon} $|$ \emph{USAA 1st Place} $|$ \emph{JavaScript, Manifest V3, AI, Machine Learning}}{Feb 2024}
+          \resumeItemListStart
+            \resumeItem{Developed a Chrome extension using JavaScript and Manifest V3 that integrated with Expedia and Yelp, feeding data into an AI platform to generate personalized recommendations}
+            \resumeItem{Leveraged AI algorithms to analyze data in real time, delivering personalized recommendations to online users}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Filen} $|$ \emph{React Native, JavaScript, Rust, AES-256-GCM, Performance Optimization}}{2022 -- 2023}
+          \resumeItemListStart
+            \resumeItem{Implemented AES-256-GCM encryption in Rust and extended SDKs to optimize secure file uploads and downloads}
+            \resumeItem{Resolved critical memory defects, reducing memory usage by 50\% while improving upload throughput and stability}
+          \resumeItemListEnd
+    \resumeProjectHeading
+          {\textbf{PC\textsuperscript{2} Contest Automation} $|$ \emph{Java, PC\textsuperscript{2}, Servlets, Jsoup, SQLite}}{2020 -- 2026}
+          \resumeItemListStart
+            \resumeItem{Reverse-engineered the closed-source PC\textsuperscript{2} contest system and built a Java automation library that regenerates a fully configured UIL state competition in $\sim$10 minutes, replacing days of manual setup}
+            \resumeItem{Built a Java servlet platform for UIL contests with a live public scoreboard, self-service team registration, and automated score reports merging written scores with scraped PC\textsuperscript{2} results}
+            \resumeItem{Added deadline-enforced appeals and gated distribution of PC\textsuperscript{2} judge software and sample data so teams without Java could compete immediately}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {State University | Springfield, TX}{May 2025}
+      {Bachelor of Science in Computer Science}{}
+      \resumeItemListStart
+        \resumeItem{GPA: 3.9; Summa Cum Laude}
+      \resumeItemListEnd
+    % \resumeSubheading
+    %   {State University | Springfield, TX}{}
+    %   {Master of Engineering in Computer Engineering}{Aug 2025 -- Present}
+  \resumeSubHeadingListEnd
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: English, Chinese, Japanese} \\
+     \textbf{Programming Languages}{: TypeScript, JavaScript, Rust, Bash, Python, Java, C/C++, SQL} \\
+     \textbf{Frameworks \& Libraries}{: React, Tailwind CSS, Chakra UI, TanStack Query, Zustand, Axios, React Native, Axum} \\
+     \textbf{AI Tools \& Frameworks}{: Cursor, GitHub Copilot, ChatGPT, Claude Code, Mastra, Cloudflare Workers AI} \\
+    %  \textbf{Data \& APIs}{: PostgreSQL, D1, R2, Microsoft SQL Server, SQLite, MongoDB, REST APIs, JWT} \\
+    %  \textbf{Cloud \& DevOps}{: Cloudflare Workers, Workers AI, Tunnels, VPC, AWS EKS, S3, EC2, DynamoDB, Kubernetes, Helm, Docker, CI/CD} \\
+    %  \textbf{Security \& Tools}{: AES-256-GCM, Git, Linux, Postman, Splunk, Elasticsearch, CrowdStrike, ExtraHop, VS Code} \\
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}

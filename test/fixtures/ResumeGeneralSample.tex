@@ -1,0 +1,249 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+% ATS unicode mapping: pdfTeX-only primitives; guard so the file also compiles under XeTeX (Tectonic)
+\ifdefined\pdfglyphtounicode
+  \input{glyphtounicode}
+\fi
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-9pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable (pdfTeX-only; no-op under XeTeX)
+\ifdefined\pdfgentounicode
+  \pdfgentounicode=1
+\fi
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-3pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-8pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-8pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-8pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Jane Q Sample} \\ \vspace{0pt}
+    \small 555-010-4321 $|$ \href{mailto:jane.sample@example.com}{\underline{jane.sample@example.com}} $|$ 
+    \href{https://github.com/janesample}{\underline{github.com/janesample}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {State University | Springfield, TX}{GPA: 3.95}
+      {Bachelor of Science in Computer Science}{Aug 2022 -- May 2025}
+    % \resumeSubheading
+    %   {State University | Springfield, TX}{}
+    %   {Master of Engineering in Computer Engineering}{Aug 2025 -- Present}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Developer (focus on Frontend)}{Jun 2025 -- Present}
+      {SampleCo}{Springfield, TX}
+      \resumeItemListStart
+        \resumeItem{Designed and Deployed architecture for permissioning microservice using Kubernetes, Helm Charts, and AWS EKS}
+        \resumeItem{Build clean, maintainable SPAs that consume REST APIs to deliver performant, data-driven user experiences.}
+        \resumeItem{Created client-facing payment portal driving \$30k in daily network transactions saving millions in commissions}
+        \resumeItem{Utilize popular tools such as React, Typescript, Tailwind CSS, Chakra UI, Zustand, Tanstack Query, and Axios}
+        \resumeItem{Developed company-specific component library using Tailwind CSS boosting development speed by $\sim$30\%}
+        \resumeItem{Raise and remediate frontend security gaps: exposed API keys or plain‑text credentials; pentesting endpoints}
+        \resumeItem{Rewrite CI/CD to auto-deploy eliminating bottlenecks, reducing deployment time by 50\% and ensuring 0 downtime}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Security Analyst}{Sep 2022 -- May 2025}
+      {State University Security Apprenticeship Program}{Springfield, TX}
+      \resumeItemListStart
+        \resumeItem{Utilized Splunk and Elastic SIEMs to aggregate data using SQL, ESQL, Splunk Query, Kibana, and GraphQL}
+        \resumeItem{Analyzed network packets from Extrahop and device endpoints’ logging data sourced through CrowdStrike Falcon}
+        \resumeItem{Bolster campus network security automating workflows with Python \& Postman to retrieve data from REST APIs}
+      \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+    % \resumeSubheading
+    %   {Full Stack Developer}{Jul 2020 -- Apr 2022}
+    %   {E-Motion Robotics}{Houston, TX}
+    %   \resumeItemListStart
+    %     \resumeItem{Developed an advanced administrator dashboard frontend using ReactJS, reaching out to users for feedback}
+    %     \resumeItem{Integrated camera sensors with the backend server using MQTT protocol, utilizing Microsoft SQL Server 
+    %     to store sensor data and facilitated data exchange between the server and a ReactJS web application through REST APIs}
+    %     \resumeItem{Managed and lead a team of 3 developers to create a scalable, dynamically deployable full stack application;
+    %     assigned tasks and conducted code reviews, ensuring code quality and adherence to project requirements}
+    % \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+    \resumeProjectHeading
+    {\textbf{FilenFoto} $|$ \emph{Swift, SwiftUI, CoreData, Accelerate, UIKit, iOS Design}}{Oct 2024 -- Present}
+      \resumeItemListStart
+        \resumeItem{Developed efficient encrypted searchable Photo library utilizing CoreData and SwiftUI in tandem with UIKit}
+        \resumeItem{Engineered critical file encryption and decryption methods allowing for parallel download and writing}
+        \resumeItem{Researched efficient thumbnail storage system using Accelerate framework for extremely fast scrollable image grids}
+      \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{CJE Dictionary} $|$ \emph{Swift, SwiftUI, SQLite, MongoDB, Javascript, Git}}{Jun 2023 -- Present}
+          \resumeItemListStart
+            \resumeItem{Designed a seamless dictionary app using SwiftUI for iOS devices, supporting offline search capabilities}
+            \resumeItem{Optimized SQLite and MongoDB queries to bring search speeds down from 2 seconds to 10 ms}
+            \resumeItem{Built a robust plugin system based on an asynchronous Apple Webkit framework using Javascript to parse different dictionary HTML formats
+            which can be dynamically updated through Github versioning}
+          \resumeItemListEnd
+    \resumeProjectHeading
+          {\textbf{Fovus Challenge} $|$ \emph{AWS, CDK, DynamoDB, S3, AWS Amplify, Amazon VPC, EC2, Bash}}{Jun 2024}
+          \resumeItemListStart
+            \resumeItem{Built a scalable, serverless, self-deployable web application using AWS CDK, DynamoDB, S3, and AWS Amplify that
+            can automatically start/stop EC2 instances while ensuring network security through pre-signed URLs}
+          \resumeItemListEnd  
+    \resumeProjectHeading
+          {\textbf{TAMUHack Hackathon} $|$ \emph{USAA 1st Place} $|$ \emph{Javascript, Manifest V3, AI, Machine Learning}}{Feb 2024}
+          \resumeItemListStart
+            \resumeItem{Developed Chrome extension using Javascript and Manifest V3 that integrated with travel websites such as Expedia
+            and Yelp feeding into an AI platform to compile optimized user based recommendations}
+            \resumeItem{Leveraged AI algorithms to analyze data real-time delivering personalized recommendations to online users}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Filen} $|$ \emph{React Native, Objective-C, Swift, Javascript, Debugging, Memory Optimization}}{Feb 2023 -- May 2024}
+          \resumeItemListStart
+            \resumeItem{Developed a ReactJS npm package using Objective-C and Swift interfacing with iOS Photos API for complex media types
+            such as Live Photos and Burst Photos, achieving over 175 downloads}
+            \resumeItem{Resolved critical memory usage bugs within the FileProvider extension causing forced termination from the kernel using
+            Xcode Instruments, reducing memory usage by 50\% in addition to bolstering upload speeds}
+          \resumeItemListEnd
+      % \resumeProjectHeading
+      %     {\textbf{SkyMobile \& SkyScrapeAPI} $|$ \emph{Flutter, Dart, Web Scraping, Advanced Analytics}}{Oct 2018 -- Feb 2023}
+      %     \resumeItemListStart
+      %       \resumeItem{Led a team of 4 to develop a Flutter mobile application for Android and iOS devices, reaching 1000+ downloads}
+      %       \resumeItem{Engineered an API using Dart with Unit Testing to scrape data from the web and parsing into JSON objects}
+      %       \resumeItem{Analyzed grade data from multiple students to formulate an algorithm to accurately calculate GPAs}
+      %     \resumeItemListEnd
+    % \resumeProjectHeading
+    %       {\textbf{BianOS \& PistachiOS} $|$ \emph{x86 \& ARM Assembly, C, OS Development, QEMU}}{Jul 2020 -- Oct 2020}
+    %       \resumeItemListStart
+    %         \resumeItem{Explored x86 and ARM assembly to develop a bootloader and kernel for a minimal custom OS}
+    %         \resumeItem{Built foundational components of an operating systems, including assembly boot loading, 
+    %         basic I/O, keyboard drivers, memory management (paging implementing malloc and heap), the Interrupt Descriptor Table (IDT)}
+    %       \resumeItemListEnd   
+    \resumeSubHeadingListEnd
+
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Swift, Objective-C, Typescript, Javascript, Java, Python, C/C++, SQL (Postgres, Microsoft SQL, SQLite), NoSQL (MongoDB), Dart, Assembly (x86 \& ARM), Bash, HTML/CSS, Rust} \\
+     \textbf{Developer Tools}{: Git, Docker, Kubernetes, Xcode, Xcode Instruments, VS Code, Linux, Splunk, Extrahop, Elasticsearch, Crowdstrike} \\
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}

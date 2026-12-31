@@ -1,0 +1,15 @@
+{
+  "name": "autojobapper-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./server.ts",
+    "./rpc": "./rpc.ts",
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": ["server.ts", "rpc.ts", "gui"],
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  }
+}
